@@ -1,1 +1,1 @@
-{"id":"1637c83f94e4700a2b72a65f9e586b2e.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.web.test_cart_smoke.TestCartSmoke#test_remove_item_from_cart","name":"test_remove_item_from_cart","status":"broken","testResultsByEnv":{"default":"dd8362e7e90aab96cc35e288ebe318b9"}}
+{"id":"1637c83f94e4700a2b72a65f9e586b2e.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.web.test_cart_smoke.TestCartSmoke#test_remove_item_from_cart","name":"test_remove_item_from_cart","status":"passed","testResultsByEnv":{"default":"184496998d09ebe2bbc4914179c1e82b"}}
