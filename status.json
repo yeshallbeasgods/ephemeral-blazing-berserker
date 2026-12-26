@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "project": "ephemeral-blazing-berserker",
-  "overall": "failed",
-  "generatedAt": "2026-12-25T17:56:43.881Z",
+  "overall": "passed",
+  "generatedAt": "2026-12-26T16:58:59.870Z",
   "trigger": "schedule",
   "branch": "main",
   "commit": {
@@ -11,18 +11,18 @@
     "url": "https://github.com/yeshallbeasgods/ephemeral-blazing-berserker/commit/bca9113a6546b16d5f6e1d1f378c2d6bfe3087d4"
   },
   "run": {
-    "id": "51825271502",
-    "url": "https://github.com/yeshallbeasgods/ephemeral-blazing-berserker/actions/runs/51825271502"
+    "id": "51978928869",
+    "url": "https://github.com/yeshallbeasgods/ephemeral-blazing-berserker/actions/runs/51978928869"
   },
   "layers": {
     "lint": "success",
-    "smoke": "failure"
+    "smoke": "success"
   },
   "tests": {
     "total": 6,
-    "passed": 5,
+    "passed": 6,
     "failed": 0,
-    "broken": 1,
+    "broken": 0,
     "skipped": 0,
     "flaky": 0
   },
